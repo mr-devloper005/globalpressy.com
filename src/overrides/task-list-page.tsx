@@ -70,9 +70,6 @@ export async function TaskListPageOverride({ task, category: _category }: { task
                         </Link>
                       </h2>
                       <div className="mt-3 flex flex-wrap gap-x-4 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">
-                        <time dateTime={post.publishedAt ? new Date(post.publishedAt).toISOString() : undefined}>
-                          {new Date(post.publishedAt || Date.now()).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
-                        </time>
                         <span>by {post.authorName || 'Editorial desk'}</span>
                         <span className="tabular-nums text-foreground/40">#{String(i + 1).padStart(2, '0')}</span>
                       </div>
